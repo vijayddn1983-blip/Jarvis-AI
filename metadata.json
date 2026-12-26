@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Personal bilingual AI phone assistant for voice commands, smart task planning, reminders, notes, and authorized Android automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

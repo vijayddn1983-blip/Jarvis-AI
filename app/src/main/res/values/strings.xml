@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="accessibility_service_label">Jarvis Assistant Control</string>
+    <string name="accessibility_service_description">Executes authorized on-screen actions such as Back, Home, scrolling, typing text into focused fields, and taking a screenshot only when explicitly commanded and confirmed by you. Never monitors your screen in the background.</string>
+    <string name="notification_listener_label">Jarvis Notification Reader</string>
+    <string name="reminder_channel_name">Jarvis Reminders</string>
+    <string name="reminder_channel_desc">Alerts for voice and text reminders created in Jarvis.</string>
+    <string name="nav_command">Command</string>
+    <string name="nav_hub">Hub</string>
+    <string name="nav_security">Security</string>
+    <string name="nav_settings">Settings</string>
+</resources>
